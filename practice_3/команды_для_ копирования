@@ -1,0 +1,7 @@
+uv run portscan 1.1.1.1 tcp/80,443 udp/53
+uv run portscan 1.1.1.1 tcp/79-82 udp/52-54
+uv run portscan -j 50 --timeout 1 1.1.1.1 tcp/20-100
+uv run portscan -v 1.1.1.1 tcp/80 udp/53
+uv run portscan -g 1.1.1.1 tcp/53,80 udp/53
+uv run portscan -v -g 1.1.1.1 tcp/53,80,443 udp/53
+uv run portscan 1.1.1.1 tcp/80 -v -g --timeout 1.5 -j 10

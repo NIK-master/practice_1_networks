@@ -15,7 +15,7 @@ from scapy.config import conf  # noqa: E402
 from scapy.layers.inet import ICMP, IP, TCP, UDP  # noqa: E402
 from scapy.sendrecv import send, sr1  # noqa: E402
 
-conf.verb = 0  # Запрещаем scapy печатать служебные сообщения (типа "Sent 1 packets")
+conf.verb = 0
 
 # Лок потоков, чтобы не перемешивали текст при одновременном print
 print_lock = threading.Lock()
