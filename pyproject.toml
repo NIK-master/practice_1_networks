@@ -12,6 +12,7 @@ dependencies = [
 
 [project.scripts]
 portscan = "practice_3.portscan:main"
+traceroute = "practice_4.traceroute:main"
 
 [tool.uv]
 package = true
