@@ -1,0 +1,3 @@
+uv run traceroute 1.1.1.1 icmp
+uv run traceroute -p 53 1.1.1.1 tcp
+uv run traceroute 8.8.8.8 udp

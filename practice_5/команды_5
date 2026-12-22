@@ -1,0 +1,8 @@
+Базовый вывод (10 пакетов)
+sudo python3 -m practice_5.cli -i eth0 -c 10
+
+Подробный режим + hex-дамп + фильтр по TCP и порту 443
+sudo python3 -m practice_5.cli -i eth0 -v -x --proto tcp --port 443 -c 5
+
+Запись в pcap-файл (20 пакетов)
+sudo python3 -m practice_5.cli -i eth0 -w dump.pcap -c 20

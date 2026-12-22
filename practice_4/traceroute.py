@@ -110,10 +110,7 @@ def run_traceroute(dst_ip: str, proto: str, timeout: float, port: int, max_hops:
 
         if reply is None:
             # Формат при истечении таймаута
-            if show_as:
-                print(f"{ttl} *")
-            else:
-                print(f"{ttl} *")
+            print(f"{ttl} *")
             continue
 
         hop_ip = reply.src
